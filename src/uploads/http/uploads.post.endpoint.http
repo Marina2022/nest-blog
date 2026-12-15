@@ -1,0 +1,10 @@
+POST http://localhost:3000/uploads
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjMyLCJlbWFpbCI6ImdAYWxlbmExMTEucnUiLCJpYXQiOjE3OTY5ODk3MjMsImV4cCI6MTc5Njk5MzMyMywiYXVkIjoibG9jYWxob3N0OjMwMDAiLCJpc3MiOiJsb2NhbGhvc3Q6MzAwMCJ9.C6YFi4OJUzineNlu7_I4ShoJXA0h33Nq0qAmUrx9pEo
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="pict3.jpg"
+Content-Type: image/jpeg
+
+< ./pict3.jpg
+--WebAppBoundary--

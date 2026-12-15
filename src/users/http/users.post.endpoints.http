@@ -1,0 +1,26 @@
+POST  http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Ирина",
+  "lastName": "Чистякова-3",
+  "email": "g@alena119.ru",
+  "password": "0000000000"
+}
+
+### many
+
+POST  http://localhost:3000/users/create-many
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjMyLCJlbWFpbCI6ImdAYWxlbmExMTEucnUiLCJpYXQiOjE3OTcwODI1NTQsImV4cCI6MTc5NzA4NjE1NCwiYXVkIjoibG9jYWxob3N0OjMwMDAiLCJpc3MiOiJsb2NhbGhvc3Q6MzAwMCJ9.HJnfNhXFcTTjmxLc8Jq2aOhbyZUjMHA7IKqoFOfZce4
+
+{
+  "users": [
+    {
+      "name": "Федя",
+      "lastName": "Иутин",
+      "email": "ggg@doa.ru",
+      "password": "12345678"
+    }
+  ]
+}

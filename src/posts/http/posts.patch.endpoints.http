@@ -1,0 +1,18 @@
+PATCH http://localhost:3000/posts/
+Content-Type: application/json
+
+{
+  "title": "updated post 17",
+  "postType": "page",
+  "slug": "post17",
+  "status": "draft",
+  "content": "try more",
+  "featuredImageUrl": "http://localhost.com/images/image1.jpg",
+  "publishedOn": "2026-11-16T07:46:32+0000",
+  "tags": [1],
+  "metaOptions": {
+    "metaValue": "{\"sidebarEnabled\": true}"
+  },
+  "authorId": 2,
+  "id": 17
+}

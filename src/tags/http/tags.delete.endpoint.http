@@ -1,0 +1,4 @@
+DELETE http://localhost:3000/tags/2
+
+### soft delete
+DELETE http://localhost:3000/tags/soft-delete/1

@@ -1,0 +1,7 @@
+### убрали обработчик в сервисе для всех юзеров
+GET http://localhost:3000/users?page=5
+
+### user по ID
+GET http://localhost:3000/users/12?
+    page=1
+    &limit=10

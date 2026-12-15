@@ -1,0 +1,18 @@
+POST http://localhost:3000/posts/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoiZ2dnZ2dnQGFsZW5hLnJ1IiwiaWF0IjoxNzk2ODAzMTY0LCJleHAiOjE3OTY4MDY3NjQsImF1ZCI6ImxvY2FsaG9zdDozMDAwIiwiaXNzIjoibG9jYWxob3N0OjMwMDAifQ.UsOdaeqK7cxwECkTpzD932Bf0DMhaLMdwKkpT3v3hDY
+
+{
+  "title": "My post #19",
+  "postType": "page",
+  "slug": "post19",
+  "status": "draft",
+  "content": "try more",
+  "featuredImageUrl": "http://localhost.com/images/image1.jpg",
+  "publishedOn": "2026-11-16T07:46:32Z",
+  "tags": [5,6],
+  "metaOptions": {
+    "metaValue": "{\"sidebarEnabled\": true}"
+  }
+
+}
