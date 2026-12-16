@@ -30,6 +30,7 @@ export class Tag {
   })
   slug: string;
 
+
   @Column({
     type: 'text',
     nullable: true,
